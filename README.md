@@ -1,2 +1,2 @@
 # Energy-Consumption-Prediction
-Machine Learning model to predict energy usage.
+Machine Learning model to predict house price.
